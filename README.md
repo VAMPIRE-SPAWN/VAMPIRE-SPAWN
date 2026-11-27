@@ -7,7 +7,8 @@
 
 <p align="center">
 <img width="375" height="30" alt="Screenshot 2026-10-28 220133" src="https://github.com/user-attachments/assets/76c8b159-e262-4984-a577-97859be03b94" />
-
+  
+<p align="center">
 Feel free to join our Discord Hellsing server if you're interested in the anime -> https://discord.gg/aykHwz4uA
 
 <p align="center">
