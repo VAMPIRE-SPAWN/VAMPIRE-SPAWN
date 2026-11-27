@@ -9,8 +9,7 @@
 <img width="375" height="30" alt="Screenshot 2026-10-28 220133" src="https://github.com/user-attachments/assets/76c8b159-e262-4984-a577-97859be03b94" />
 
 <p align="center">
-<img width="1187" height="667" alt="Screenshot 2026-11-12 203504" src="https://github.com/user-attachments/assets/21233c77-f311-4364-8b7e-47f5c8b9301e" />
-
+<img width="731" height="309" alt="Screenshot 2026-11-27 111325" src="https://github.com/user-attachments/assets/dc66799d-03d9-4437-93de-d0c1a31c3641" />
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
